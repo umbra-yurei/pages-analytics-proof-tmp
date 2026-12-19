@@ -1,0 +1,5 @@
+title = "Pages analytics proof (throwaway)"
+themes = [ "tako" ]
+
+[analytics]
+enabled = true
